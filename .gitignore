@@ -1,0 +1,19 @@
+# Konfigurasi lokal dan kredensial (JANGAN unggah)
+/config.php
+/config.local.php
+/.env
+/.env.*
+!.env.example
+
+# Sistem operasi
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Log dan file sementara
+*.log
+*.tmp
+
+# Editor
+.vscode/
+.idea/

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hasil Penilaian · Fire Risk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23DC2626'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/app.css?v=20261129">
+</head>
+<body data-role="user" data-active="hasil" data-root="">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="crumb">Beranda / Penilaian / Hasil</div>
+      <h1 class="page-title">Hasil Penilaian Risiko</h1>
+      <div id="flash"></div>
+
+      <div class="hasil-grid" style="grid-template-columns:519px 1fr">
+        <div class="card gauge-card" style="height:437px">
+          <h2 class="card-h">Tingkat Risiko Kebakaran</h2>
+          <div class="card-sub">Hasil perhitungan Certainty Factor</div>
+          <div class="gauge-wrap" style="position:absolute;top:97px;left:50%;margin:0 0 0 -180px;width:360px;height:200px">
+            <svg width="360" height="200" viewBox="0 0 360 200" id="gaugeSvg" aria-hidden="true"></svg>
+            <div class="gauge-val" style="top:134px"><b id="gVal">0.00</b><span id="gSub"></span></div>
+          </div>
+          <div class="gauge-pill" id="gPill" style="top:327px"></div>
+          <div class="legend4">
+            <div><i class="bg-rendah"></i><b>Rendah</b><small>&lt; 0.40</small></div>
+            <div><i class="bg-sedang"></i><b>Sedang</b><small>0.40–0.69</small></div>
+            <div><i class="bg-tinggi"></i><b>Tinggi</b><small>0.70–0.89</small></div>
+            <div><i class="bg-sangat"></i><b>Sangat Tinggi</b><small>≥ 0.90</small></div>
+          </div>
+        </div>
+        <div class="right-stack">
+          <div class="card sum-card" style="height:261px">
+            <h2 class="card-h">Ringkasan Penilaian</h2>
+            <div class="sum-list">
+              <div class="sum-row"><span>Permukiman</span><b id="sNama"></b></div>
+              <div class="sum-row"><span>Lokasi</span><b id="sLokasi"></b></div>
+              <div class="sum-row"><span>Tanggal Penilaian</span><b id="sTgl"></b></div>
+              <div class="sum-row"><span>Rule yang cocok</span><b id="sRule"></b></div>
+              <div class="sum-row"><span>Nilai CF Akhir</span><b id="sCf"></b></div>
+            </div>
+          </div>
+          <div class="mini-cards">
+            <div class="card mcard"><span class="ico"><svg class="ic " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span><h3>Detail Faktor Risiko</h3><p>Rincian kondisi, CF user, dan CF pakar</p><a class="link" id="lnkDetail" href="detail.html">Buka <svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+            <div class="card mcard"><span class="ico"><svg class="ic " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg></span><h3>Rekomendasi Mitigasi</h3><p>Saran tindakan sesuai tingkat risiko</p><a class="link" id="lnkRekom" href="rekomendasi.html">Buka <svg class="ic " width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+          </div>
+        </div>
+      </div>
+      <div class="card contrib"><h2 class="card-h" style="margin-bottom:14px">Kontribusi Rule terhadap CF Akhir</h2><div id="contrib"></div></div>
+    </main>
+  </div>
+</div>
+<script src="assets/js/core.js?v=20261129"></script>
+<script src="assets/js/pages/hasil.js?v=20261129"></script>
+</body>
+</html>

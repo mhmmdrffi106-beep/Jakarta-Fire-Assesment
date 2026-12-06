@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faktor Risiko · Fire Risk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23DC2626'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/app.css?v=20261129">
+</head>
+<body data-role="user" data-active="faktor" data-root="">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="crumb">Beranda / Penilaian Baru / Faktor Risiko</div>
+      <h1 class="page-title">Tentukan Kondisi Faktor Risiko</h1>
+      <div id="flash"></div>
+<div class="steps"><div class="step done"><b><svg class="ic " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></b><span>Data Permukiman</span></div><div class="step-line done"></div><div class="step on"><b>2</b><span>Kondisi Faktor Risiko</span></div><div class="step-line "></div><div class="step "><b>3</b><span>Hasil Penilaian</span></div></div>
+      <div class="card locbar"><svg class="ic " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><b id="lbNama"></b><span class="d" id="lbDetail"></span><span class="ok" id="faktorCount"></span></div>
+      <form id="faktorForm">
+        <div class="fgrid" id="fgrid"></div>
+        <div class="f-actions">
+          <a class="btn btn-secondary" id="btnBack" href="input.html" style="min-width:156px"><svg class="ic " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Kembali</a>
+          <span class="mid">Menjalankan perhitungan Certainty Factor</span>
+          <button class="btn btn-primary" type="submit" style="min-width:289px"><svg class="ic " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>Simpan &amp; Proses Penilaian</button>
+        </div>
+      </form>
+    </main>
+  </div>
+</div>
+<script src="assets/js/core.js?v=20261129"></script>
+<script src="assets/js/pages/faktor.js?v=20261129"></script>
+</body>
+</html>

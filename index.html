@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>Fire Risk</title></head>
+<body data-root=""><p style="font-family:system-ui;padding:24px">Memuat…</p>
+<script src="assets/js/core.js?v=20261129"></script>
+<script>
+FR.me().then(function (d) {
+  location.replace(d.user ? (d.user.role === 'admin' ? 'admin/dashboard.html' : 'dashboard.html') : 'login.html');
+}).catch(function (e) { document.body.innerHTML = '<p style="font-family:system-ui;padding:24px;color:#B91C1C">' + FR.esc(e.message) + '</p>'; });
+</script></body></html>

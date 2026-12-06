@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riwayat Penilaian · Fire Risk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23DC2626'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/app.css?v=20261129">
+</head>
+<body data-role="user" data-active="hasil" data-root="">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="crumb">Beranda / Hasil Penilaian / Riwayat</div>
+      <h1 class="page-title">Riwayat Penilaian</h1>
+      <div id="flash"></div>
+
+      <div class="card" style="overflow:hidden">
+        <table class="tbl">
+          <thead><tr><th>Permukiman</th><th>Kelurahan</th><th>Wilayah</th><th>Tanggal</th><th>CF</th><th>Tingkat Risiko</th></tr></thead>
+          <tbody id="tbRiwayat"></tbody>
+        </table>
+        <div class="tbl-foot"><span id="rwInfo"></span><div id="rwPager"></div></div>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="assets/js/core.js?v=20261129"></script>
+<script src="assets/js/pages/riwayat.js?v=20261129"></script>
+</body>
+</html>

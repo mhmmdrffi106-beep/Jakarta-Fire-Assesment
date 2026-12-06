@@ -1,0 +1,161 @@
+{
+ "_catatan": "Data hanya memuat yang berhasil diverifikasi dari situs resmi. Tambahkan entri baru pada array 'titik' tiap wilayah (jenis: Sektor/Pos). Sektor dipetakan ke kecamatan.",
+ "darurat": "112",
+ "dinas": {
+  "nama": "Dinas Penanggulangan Kebakaran dan Penyelamatan (Gulkarmat) Provinsi DKI Jakarta",
+  "alamat": "Jl. Kyai Haji Zainul Arifin No.71, RT.10/RW.10, Duri Pulo, Gambir, Jakarta Pusat 10140",
+  "telp": "021-6344579",
+  "email": "damkardki@jakarta.go.id",
+  "situs": "https://pemadam.jakarta.go.id"
+ },
+ "wilayah": {
+  "Jakarta Pusat": {
+   "sudin": {
+    "nama": "Sudin Gulkarmat Jakarta Pusat",
+    "alamat": "Jl. K.H. Zainul Arifin No.71, Duri Pulo, Gambir",
+    "telp": "021-6344579",
+    "ket": "Nomor call center Dinas Gulkarmat DKI",
+    "sumber": "pemadam.jakarta.go.id"
+   },
+   "titik": []
+  },
+  "Jakarta Utara": {
+   "sudin": {
+    "nama": "Sudin Gulkarmat Jakarta Utara",
+    "alamat": null,
+    "telp": "021-6344579",
+    "ket": "Nomor call center Dinas Gulkarmat DKI",
+    "sumber": "pemadam.jakarta.go.id"
+   },
+   "titik": []
+  },
+  "Jakarta Barat": {
+   "sudin": {
+    "nama": "Sudin Gulkarmat Jakarta Barat",
+    "alamat": "Jl. Tanjung Duren Raya No.1C, Tanjung Duren Utara, Grogol Petamburan 11470",
+    "telp": "021-5682284",
+    "email": "damkar.jakbar@jakarta.go.id",
+    "sumber": "pemadam.jakarta.go.id"
+   },
+   "titik": [
+    {
+     "jenis": "Sektor",
+     "nama": "Sektor Cengkareng",
+     "kecamatan": "Cengkareng",
+     "alamat": "Jl. Raya Palem Lestari",
+     "telp": "021-5553444",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Sektor",
+     "nama": "Sektor Grogol Petamburan",
+     "kecamatan": "Grogol Petamburan",
+     "alamat": "Jl. Perdana, Kel. Wijaya Kusuma",
+     "telp": "021-56968068",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Pos",
+     "nama": "Pos Duta Mas",
+     "kecamatan": "Grogol Petamburan",
+     "alamat": "Jl. Wijaya Kusuma Blok TT No.9",
+     "telp": "564844",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Pos",
+     "nama": "Pemadam Kebakaran Tanjung Duren",
+     "kecamatan": "Grogol Petamburan",
+     "alamat": "Jl. Tanjung Duren Raya No.1, Tanjung Duren Utara",
+     "telp": "021-5682284",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Sektor",
+     "nama": "Sektor Kalideres",
+     "kecamatan": "Kalideres",
+     "alamat": "Komp. Perumahan Citra Garden",
+     "telp": "021-5553474",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Sektor",
+     "nama": "Sektor Kebon Jeruk",
+     "kecamatan": "Kebon Jeruk",
+     "alamat": "Komp. Perum Kebon Jeruk Baru",
+     "telp": "021-5300113",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Sektor",
+     "nama": "Sektor 5 Kebon Jeruk",
+     "kecamatan": "Kebon Jeruk",
+     "alamat": "Jl. Perumahan Kebon Jeruk Baru Blok C.2 No.4, RT.8/RW.8",
+     "telp": "021-5607323",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Sektor",
+     "nama": "Sektor Kembangan",
+     "kecamatan": "Kembangan",
+     "alamat": "Jl. Raya Kembangan",
+     "telp": "021-58304418",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Sektor",
+     "nama": "Sektor Palmerah",
+     "kecamatan": "Palmerah",
+     "alamat": "Jl. Taman Bunga 1 No.113, RT.4/RW.1",
+     "telp": "021-29334747",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Sektor",
+     "nama": "Sektor Taman Sari",
+     "kecamatan": "Taman Sari",
+     "alamat": "Jl. Kemukus, Pinangsia",
+     "telp": "021-6916503 / 6916504",
+     "sumber": "haijakarta.id"
+    },
+    {
+     "jenis": "Pos",
+     "nama": "Pos Lokasari",
+     "kecamatan": "Taman Sari",
+     "alamat": "Jl. Mangga Besar VII No.6, RW.2",
+     "telp": "0815-1389-9397",
+     "sumber": "barat.jakarta.go.id"
+    },
+    {
+     "jenis": "Sektor",
+     "nama": "Sektor Tambora",
+     "kecamatan": "Tambora",
+     "alamat": "Jl. Tiang Bendera, Kel. Roa Malaka",
+     "telp": "021-6918237",
+     "sumber": "haijakarta.id"
+    }
+   ]
+  },
+  "Jakarta Selatan": {
+   "sudin": {
+    "nama": "Sudin Gulkarmat Jakarta Selatan",
+    "alamat": "Jl. Lebak Bulus Raya No.38H, Pondok Pinang, Kebayoran Lama 12310",
+    "telp": "021-7694519",
+    "email": "damkar.jaksel@jakarta.go.id",
+    "wa": "0858-9209-9310",
+    "sumber": "pemadam.jakarta.go.id"
+   },
+   "titik": []
+  },
+  "Jakarta Timur": {
+   "sudin": {
+    "nama": "Sudin Gulkarmat Jakarta Timur",
+    "alamat": "Jl. Matraman Raya No.132, Kebon Manggis, Matraman 13150",
+    "telp": "021-85904904",
+    "ket": "Sumber non-resmi (idalamat.com), mohon konfirmasi saat menghubungi",
+    "sumber": "idalamat.com"
+   },
+   "titik": []
+  }
+ }
+}

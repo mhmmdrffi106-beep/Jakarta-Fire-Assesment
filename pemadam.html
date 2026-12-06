@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hubungi Pemadam · Fire Risk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23DC2626'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/app.css?v=20261129">
+</head>
+<body data-role="user" data-active="pemadam" data-root="">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="crumb">Beranda / Hubungi Pemadam</div>
+      <h1 class="page-title">Hubungi Pemadam</h1>
+      <div id="flash"></div>
+      <div class="pm-top" id="pmTop"></div>
+      <div class="card pm-filter">
+        <div class="field"><label class="lbl" for="fWilayah">Wilayah</label>
+          <select class="select" id="fWilayah"><option value="">Pilih wilayah</option><option>Jakarta Pusat</option><option>Jakarta Utara</option><option>Jakarta Barat</option><option>Jakarta Selatan</option><option>Jakarta Timur</option></select></div>
+        <div class="field"><label class="lbl" for="fSektor">Sektor (kecamatan)</label>
+          <select class="select" id="fSektor" disabled><option value="">Semua sektor</option></select></div>
+        <div class="field"><label class="lbl" for="fPos">Pos</label>
+          <select class="select" id="fPos" disabled><option value="">Semua pos</option></select></div>
+      </div>
+      <div class="grid-2-1">
+        <div id="pmList" class="pm-list"></div>
+        <div class="pm-side">
+          <div class="map"><iframe class="mapframe" id="pmMap" title="Peta pos pemadam" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe><div class="maplabel" id="pmMapLabel">Pos pemadam kebakaran</div></div>
+          <a class="btn btn-primary" id="pmNear" href="https://www.google.com/maps/search/pos+pemadam+kebakaran+terdekat" target="_blank" rel="noopener">Cari pos terdekat dari lokasi saya</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="assets/js/core.js?v=20261129"></script>
+<script src="assets/js/pages/pemadam.js?v=20261129"></script>
+</body>
+</html>

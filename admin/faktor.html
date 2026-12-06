@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kelola Faktor Risiko · Fire Risk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23DC2626'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/css/app.css?v=20261129">
+</head>
+<body data-role="admin" data-active="faktor" data-root="../">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="crumb">Beranda / Basis Pengetahuan / Faktor Risiko</div>
+      <h1 class="page-title">Kelola Faktor Risiko</h1>
+      <div id="flash"></div>
+
+      <div class="split-f" style="grid-template-columns:1fr 363px">
+        <div class="card" style="overflow:hidden">
+          <div class="tools">
+            <form class="search" id="fSearch" style="width:290px"><svg class="ic " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg><input type="text" id="fQ" placeholder="Cari kode atau nama faktor..."></form>
+            <button class="btn btn-primary btn-sm" type="button" id="btnTambah" style="height:40px"><svg class="ic " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg>Tambah Faktor</button>
+          </div>
+          <table class="tbl">
+            <thead><tr><th style="width:90px">Kode</th><th style="width:210px">Nama Faktor</th><th>Deskripsi</th><th style="width:80px">Rule</th><th style="width:100px">Aksi</th></tr></thead>
+            <tbody id="tbFaktor"></tbody>
+          </table>
+          <div class="tbl-foot"><span id="fInfo"></span><div id="fPager"></div></div>
+        </div>
+        <form class="card panel" id="fForm" novalidate>
+          <input type="hidden" id="fId" value="0">
+          <div class="panel-h"><h3 id="pTitle">Tambah Faktor Risiko</h3><p id="pSub">Isi data faktor baru untuk basis pengetahuan.</p></div>
+          <div class="panel-b" style="min-height:452px">
+            <div class="field" style="margin-bottom:18px"><label class="lbl">Kode Faktor *</label><input class="input" id="fKode"><div class="field-err" data-err="kode" hidden></div></div>
+            <div class="field" style="margin-bottom:18px"><label class="lbl">Nama Faktor *</label><input class="input" id="fNama"><div class="field-err" data-err="nama" hidden></div></div>
+            <div class="field" style="margin-bottom:18px"><label class="lbl">Deskripsi</label><textarea class="textarea" id="fDesk"></textarea></div>
+            <div id="fBlock"></div>
+          </div>
+          <div class="panel-foot"><button class="btn btn-secondary" type="button" id="fBatal">Batal</button><button class="btn btn-primary" type="submit">Simpan</button></div>
+        </form>
+      </div>
+      <div class="overlay" id="delModal"><div class="modal">
+        <div class="m-ic"><svg class="ic " width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></svg></div>
+        <h3 id="delTitle">Hapus data pengetahuan?</h3>
+        <p id="delText">Data akan dihapus permanen dan tidak dapat dikembalikan.</p>
+        <div class="m-btns"><button type="button" class="btn btn-secondary" data-close>Batal</button><button type="button" class="btn btn-danger" id="delYes">Ya, Hapus</button></div>
+      </div></div>
+    </main>
+  </div>
+</div>
+<script src="../assets/js/core.js?v=20261129"></script>
+<script src="../assets/js/pages/admin-faktor.js?v=20261129"></script>
+</body>
+</html>

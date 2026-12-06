@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detail Faktor Risiko · Fire Risk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23DC2626'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/app.css?v=20261129">
+</head>
+<body data-role="user" data-active="hasil" data-root="">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="crumb">Beranda / Hasil Penilaian / Detail Faktor Risiko</div>
+      <h1 class="page-title">Detail Faktor Risiko</h1>
+      <div id="flash"></div>
+
+      <div class="card dt-card">
+        <div class="dt-h"><h2 class="card-h">Rincian Faktor dan Nilai CF</h2><div class="card-sub" id="dtSub"></div></div>
+        <table class="tbl dt-tbl">
+          <thead><tr><th>Kode</th><th>Faktor Risiko</th><th>Kondisi</th><th>CF User</th><th>Rule</th><th>CF Pakar</th><th>CF Rule</th><th>Keterangan</th></tr></thead>
+          <tbody id="tbDetail"></tbody>
+        </table>
+      </div>
+      <div class="dt-bottom">
+        <div class="card calc"><h2 class="card-h">Langkah Perhitungan Certainty Factor</h2><div id="calcSteps"></div></div>
+        <div class="card final">
+          <h2 class="card-h">Hasil Akhir</h2>
+          <div class="big"><b id="fVal">0.00</b><span id="fSub"></span><span id="fBadge"></span></div>
+          <a class="btn btn-primary btn-block" id="lnkRekom" href="rekomendasi.html"><svg class="ic " width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>Lihat Rekomendasi Mitigasi</a>
+          <a class="btn btn-secondary btn-block" id="lnkHasil" href="hasil.html"><svg class="ic " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Kembali ke Hasil Penilaian</a>
+        </div>
+      </div>
+    </main>
+  </div>
+</div>
+<script src="assets/js/core.js?v=20261129"></script>
+<script src="assets/js/pages/detail.js?v=20261129"></script>
+</body>
+</html>

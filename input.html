@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Input Data Permukiman · Fire Risk</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23DC2626'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/app.css?v=20261129">
+</head>
+<body data-role="user" data-active="input" data-root="">
+<div class="app">
+  <aside class="sidebar" id="sidebar"></aside>
+  <div class="main">
+    <header class="topbar" id="topbar"></header>
+    <main class="content">
+      <div class="crumb">Beranda / Penilaian Baru / Input Data</div>
+      <h1 class="page-title">Input Data Kondisi Permukiman</h1>
+      <div id="flash"></div>
+<div class="steps"><div class="step on"><b>1</b><span>Data Permukiman</span></div><div class="step-line "></div><div class="step "><b>2</b><span>Kondisi Faktor Risiko</span></div><div class="step-line "></div><div class="step "><b>3</b><span>Hasil Penilaian</span></div></div>
+      <form class="input-grid" id="formPm" novalidate>
+        <div class="card form-card">
+          <h2 class="card-h">Data Lokasi Permukiman</h2>
+          <div class="card-sub">Lengkapi data lokasi permukiman padat yang akan dinilai.</div>
+          <div class="field"><label class="lbl" for="nama">Nama Permukiman / Jalan *</label><input class="input" id="nama" name="nama" placeholder="Ketik nama permukiman atau jalan" autocomplete="off"><div class="field-err" data-err="nama" hidden></div></div>
+          <div class="row2">
+            <div class="field"><label class="lbl" for="wilayah">Kota / Wilayah *</label>
+              <select class="select" id="wilayah" name="wilayah"><option value="">Pilih kota / wilayah</option><option value="Jakarta Pusat">Jakarta Pusat</option><option value="Jakarta Utara">Jakarta Utara</option><option value="Jakarta Barat">Jakarta Barat</option><option value="Jakarta Selatan">Jakarta Selatan</option><option value="Jakarta Timur">Jakarta Timur</option></select><div class="field-err" data-err="wilayah" hidden></div></div>
+            <div class="field"><label class="lbl" for="kecamatan">Kecamatan *</label>
+              <select class="select" id="kecamatan" name="kecamatan" disabled><option value="">Pilih kecamatan</option></select><div class="field-err" data-err="kecamatan" hidden></div></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label class="lbl" for="kelurahan">Kelurahan *</label>
+              <select class="select" id="kelurahan" name="kelurahan" disabled><option value="">Pilih kelurahan</option></select><div class="field-err" data-err="kelurahan" hidden></div></div>
+            <div class="rtrw">
+              <div class="field"><label class="lbl" for="rt">RT *</label><select class="select" id="rt" name="rt"><option value="">Pilih RT</option></select><div class="field-err" data-err="rt" hidden></div></div>
+              <div class="field"><label class="lbl" for="rw">RW *</label><select class="select" id="rw" name="rw"><option value="">Pilih RW</option></select><div class="field-err" data-err="rw" hidden></div></div>
+            </div>
+          </div>
+          <div class="alert alert-info" style="margin-top:8px"><svg class="ic " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Data kondisi faktor risiko (kepadatan bangunan, instalasi listrik, akses jalan,<br>sarana pemadam) diisi pada langkah berikutnya.</span></div>
+          <div class="form-sep"></div>
+          <div class="req-note">* wajib diisi</div>
+          <div class="form-actions"><a class="btn btn-secondary" href="dashboard.html">Batal</a><button class="btn btn-primary" type="submit" style="min-width:232px"><svg class="ic " width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>Simpan &amp; Lanjutkan</button></div>
+        </div>
+        <div>
+          <div class="map" style="height:340px">
+            <iframe class="mapframe" id="mapFrame" title="Peta lokasi permukiman" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <div class="maplabel" id="mapLabel">Lokasi</div>
+          </div>
+          <div class="card guide">
+            <h3><svg class="ic " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg>Panduan Pengisian</h3>
+            <ul>
+              <li><i><svg class="ic " width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span>Gunakan nama permukiman yang mudah dikenali warga.</span></li>
+              <li><i><svg class="ic " width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span>Pilih kota, kecamatan, kelurahan, RT, dan RW secara berurutan.</span></li>
+              <li><i><svg class="ic " width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span>Pilihan kecamatan dan kelurahan menyesuaikan kota yang dipilih.</span></li>
+              <li><i><svg class="ic " width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><span>Data dapat diubah sebelum proses penilaian dilakukan.</span></li>
+            </ul>
+          </div>
+        </div>
+      </form>
+    </main>
+  </div>
+</div>
+<script src="assets/js/core.js?v=20261129"></script>
+<script src="assets/js/pages/input.js?v=20261129"></script>
+</body>
+</html>
